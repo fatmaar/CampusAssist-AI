@@ -1,0 +1,10 @@
+streamlit
+transformers
+torch
+scikit-learn
+numpy
+pandas
+safetensors
+google-genai
+python-dotenv
+huggingface-hub

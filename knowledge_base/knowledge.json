@@ -1,0 +1,118 @@
+
+{
+  "jurusan": {
+    "nama": "Teknik Informatika",
+    "fakultas": "Fakultas Sains dan Teknologi",
+    "universitas": "UIN Sunan Gunung Djati Bandung",
+    "alamat": "Jalan A.H. Nasution No. 105, Cipadung, Cibiru, Kota Bandung, Jawa Barat 40614",
+    "website": "https://if.uinsgd.ac.id/",
+    "email": "informatics@uinsgd.ac.id",
+    "telepon": "+62 821-1938-9338"
+  },
+  "informasi": [
+    {
+      "id": 1,
+      "intent": "lainnya",
+      "topik": "profil jurusan",
+      "keywords": [
+        "profil jurusan",
+        "teknik informatika",
+        "tentang jurusan",
+        "informatika uin"
+      ],
+      "jawaban": "Jurusan Teknik Informatika merupakan salah satu program studi di Fakultas Sains dan Teknologi UIN Sunan Gunung Djati Bandung. Jurusan ini berfokus pada pengembangan keilmuan dan teknologi di bidang informatika."
+    },
+    {
+      "id": 2,
+      "intent": "lainnya",
+      "topik": "sejarah jurusan",
+      "keywords": [
+        "sejarah jurusan",
+        "berdiri kapan",
+        "tahun berdiri",
+        "sejarah teknik informatika"
+      ],
+      "jawaban": "Jurusan Teknik Informatika UIN Sunan Gunung Djati Bandung didirikan pada tahun 2004 berdasarkan Keputusan Direktur Jenderal Kelembagaan Agama Islam Nomor DJ.II/384/2004."
+    },
+    {
+      "id": 3,
+      "intent": "akademik",
+      "topik": "kelompok keahlian",
+      "keywords": [
+        "kelompok keahlian",
+        "peminatan",
+        "bidang keahlian",
+        "konsentrasi informatika"
+      ],
+      "jawaban": "Jurusan Teknik Informatika menawarkan dua kelompok keahlian, yaitu Kecerdasan Artifisial (Artificial Intelligence) dan Komputer Terdistribusi (Distributed Computing)."
+    },
+    {
+      "id": 4,
+      "intent": "akademik",
+      "topik": "kecerdasan artifisial",
+      "keywords": [
+        "artificial intelligence",
+        "kecerdasan buatan",
+        "ai",
+        "machine learning",
+        "natural language processing"
+      ],
+      "jawaban": "Kelompok keahlian Kecerdasan Artifisial mempelajari bidang seperti machine learning, natural language processing, dan pattern recognition."
+    },
+    {
+      "id": 5,
+      "intent": "akademik",
+      "topik": "komputer terdistribusi",
+      "keywords": [
+        "distributed computing",
+        "komputer terdistribusi",
+        "cloud computing",
+        "keamanan jaringan"
+      ],
+      "jawaban": "Kelompok keahlian Komputer Terdistribusi mempelajari sistem terdistribusi, pengelolaan sumber daya, algoritma pemrograman terdistribusi, cloud computing, dan keamanan jaringan."
+    },
+    {
+      "id": 6,
+      "intent": "administrasi",
+      "topik": "kontak jurusan",
+      "keywords": [
+        "kontak jurusan",
+        "nomor telepon",
+        "email jurusan",
+        "menghubungi jurusan",
+        "sekretariat"
+      ],
+      "jawaban": "Kamu dapat menghubungi Jurusan Teknik Informatika melalui email informatics@uinsgd.ac.id atau telepon +62 821-1938-9338. Informasi lebih lanjut tersedia di https://if.uinsgd.ac.id/."
+    },
+    {
+      "id": 7,
+      "intent": "lainnya",
+      "topik": "alamat jurusan",
+      "keywords": [
+        "alamat jurusan",
+        "lokasi kampus",
+        "letak jurusan",
+        "alamat teknik informatika"
+      ],
+      "jawaban": "Jurusan Teknik Informatika UIN Sunan Gunung Djati Bandung beralamat di Jalan A.H. Nasution No. 105, Cipadung, Cibiru, Kota Bandung, Jawa Barat 40614."
+    },
+    {
+      "id": 8,
+      "intent": "akademik",
+      "topik": "akreditasi",
+      "keywords": [
+        "akreditasi",
+        "akreditasi jurusan",
+        "peringkat akreditasi",
+        "akreditasi unggul"
+      ],
+      "jawaban": "Berdasarkan Keputusan LAM INFOKOM Nomor 121/SK/LAM-INFOKOM/Ak/S/VIII/2023, Program Studi Teknik Informatika Program Sarjana memperoleh peringkat UNGGUL."
+    }
+  ],
+  "sumber": [
+    "https://if.uinsgd.ac.id/",
+    "https://if.uinsgd.ac.id/page/sejarah-jurusan",
+    "https://if.uinsgd.ac.id/page/visi-dan-misi",
+    "https://if.uinsgd.ac.id/page/kelompok-keahlian"
+  ]
+}

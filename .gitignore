@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+model_indobert/
+conversation_history.json
+.streamlit/secrets.toml
+.DS_Store
